@@ -82,7 +82,7 @@ const CategoryModal = ({
         response = await apiService.put(`/categories/${category.id}`, formData);
       }
 
-      onSave(response.data);
+      onSave(response.data.data);
       onHide(); // Close modal on success
       
     } catch (error) {

@@ -1,30 +1,5 @@
 # Bookmark Manager
 
-Lightweight bookmark manager for personal use or small teams — add, edit, tag, search and bookmarks.
-
-## Features
-- Add, edit and remove bookmarks
-- Tags and simple filtering
-- Full-text search
-- Simple user authentication
-
-## Tech stack
-- PHP (7.4+)
-- MySQL / MariaDB
-- Optional: Composer, PHPUnit
-- Runs in XAMPP / LAMP / WAMP
-
-## Requirements
-- PHP 7.4 or newer
-- MySQL 5.7+ (or MariaDB)
-- Webserver (Apache included in XAMPP)
-- Composer (if project uses dependencies)
-- Node js v22.20.0
-
-## Quickstart (XAMPP)
-1. Clone into your htdocs:
-# Bookmark Manager
-
 A modern, full-stack bookmark management application built with **Laravel 10** (backend) and **React** (frontend). Easily save, organize, tag, and search your favorite links.
 
 [![Laravel 10](https://img.shields.io/badge/Laravel-10.x-orange)](https://laravel.com)
